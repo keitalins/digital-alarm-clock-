@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(45deg, #1e3c72, #2a5298, #4a90e2);
+    background-size: 400% 400%;
+    animation: gradientAnimation 10s infinite linear alternate;
+    margin: 50px;
+    color: white;
+}
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+    width: 300px;
+    margin: auto;
+    backdrop-filter: blur(10px);
+}
+.clock {
+    font-size: 2em;
+    margin: 20px 0;
+}
+.alarm-section, .stopwatch-section {
+    margin-top: 20px;
+}
+button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+button:hover {
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+    transform: scale(1.1);
+}
+.theme-toggle {
+    background: linear-gradient(45deg, #4CAF50, #2E8B57);
+    margin-top: 20px;
+}
+.theme-toggle:hover {
+    background: linear-gradient(45deg, #2E8B57, #4CAF50);
+}
